@@ -11,7 +11,16 @@
 		"softwareTerms",
 		"companies"
 	],
-	"words": ["tanstack", "biomejs", "uuidv", "radash", "genai"],
+	"words": [
+		"tanstack",
+		"biomejs",
+		"uuidv",
+		"radash",
+		"genai",
+		"codspeed",
+		"vitest",
+		"fibo"
+	],
 	"ignorePaths": [
 		"node_modules/**",
 		"dist/**",
