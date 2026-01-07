@@ -1,5 +1,7 @@
 # conqueror
 
+[![CodSpeed](https://img.shields.io/endpoint?url=https://codspeed.io/badge.json?utm_source=badge)](https://codspeed.io/AvalancheHQ/ermianr-conqueror-4?utm_source=badge)
+
 This project was created with [Better-T-Stack](https://github.com/AmanVarshney01/create-better-t-stack), a modern TypeScript stack that combines React, TanStack Start, Self, and more.
 
 ## Features
@@ -69,6 +71,7 @@ conqueror/
 - `bun run db:generate`: Generate database migrations
 - `bun run db:migrate`: Run database migrations
 - `bun run check`: Run Biome formatting and linting
+- `bun run bench`: Run performance benchmarks
 - `cd apps/docs && bun run dev`: Start documentation site
 - `cd apps/docs && bun run build`: Build documentation site
 - `docker-compose up -d`: Start PostgreSQL database
